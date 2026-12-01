@@ -15,7 +15,6 @@
 
 - 🎓 Curso Ciência da Computação na Unit, em Sergipe.
 - 💻 Gosto de transformar ideias em coisas que dá para usar e jogar: sites, sistemas web e jogos.
-- 🎮 Hoje estou desenvolvendo, em grupo, um jogo de cartas em Unity inspirado no folclore do Nordeste.
 - 🌱 Estudando: front-end com JavaScript, C# e Unity, engenharia de software e redes de computadores.
 
 ### Tecnologias

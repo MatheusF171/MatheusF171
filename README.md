@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Matheus Fellipe 👋</h1>
+<h1 align="center">Olá, eu sou o Matheus Fellipe </h1>
 
 <p align="center">
   Estudante de <b>Ciência da Computação</b> na <b>Universidade Tiradentes (Unit)</b> · desenvolvimento web, jogos e integração de IA
